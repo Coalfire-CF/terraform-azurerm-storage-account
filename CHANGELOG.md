@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.0.1](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/compare/v3.0.0...v3.0.1) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** bump hashicorp/azurerm in / ([#177](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/issues/177)) ([db062f2](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/commit/db062f2c165623585d6a71bc9bb47774daa19e3b))
+* **deps:** bump the org-actions group across 1 directory with 8 updates ([#178](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/issues/178)) ([f152e67](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/commit/f152e67d983bfe09d8237f01111c66fc18b6ab2a))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/issues/375)) ([#173](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/issues/173)) ([2350d7f](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/commit/2350d7f04280fdc15a909459fca86426a02ee233))
+
 ## [3.0.0](https://github.com/Coalfire-CF/terraform-azurerm-storage-account/compare/v2.0.1...v3.0.0) (2026-10-21)
 
 
