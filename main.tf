@@ -17,6 +17,7 @@ locals {
 # tflint-ignore: azurerm_resources_missing_prevent_destroy # prevent_destroy cannot be set from an input; a module-wide value would block every caller's teardown. Blob, container and share soft delete protect the data.
 resource "azurerm_storage_account" "main" {
   #checkov:skip=CKV_AZURE_59:public_network_access = Disabled is set; CKV_AZURE_59 reads only the deprecated argument (azurerm 5 deprecates public_network_access_enabled)
+  #checkov:skip=CKV_AZURE_43:var.name is validated against ^[a-z0-9]{3,24}$ (variables.tf), the same rule; Checkov cannot resolve var.name and fails the check
   #checkov:skip=CKV_AZURE_33:azurerm 5 removed queue_properties, which this check reads; queue logs go to Log Analytics through module.diag (queueServices, allLogs)
   name                              = var.name
   resource_group_name               = var.resource_group_name
